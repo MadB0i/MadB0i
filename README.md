@@ -19,9 +19,6 @@
 <a href="https://github.com/MadB0i?tab=repositories">
 <img src="https://img.shields.io/badge/VIEW_ALL_PROJECTS-18181B?style=for-the-badge&logo=github&logoColor=white" alt="view all projects" />
 </a>
-<a href="https://github.com/MadB0i/MadB0i">
-<img src="https://img.shields.io/github/stars/MadB0i/MadB0i?style=for-the-badge&color=A78BFA&labelColor=18181B" alt="stars" />
-</a>
 
 </div>
 
