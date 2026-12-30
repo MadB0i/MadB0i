@@ -4,11 +4,7 @@
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&pause=1200&color=A78BFA&center=true&vCenter=true&width=680&lines=Hey%2C+I'm+Rupjyoti+%F0%9F%91%8B;I+build+things+for+web%2C+mobile+%26+AI;Useful+things.+Weird+things.+Sometimes+both.;Still+shipping...+%F0%9F%90%B1" alt="Typing SVG" />
 
-<br/>
-
-<img src="https://media.giphy.com/media/JIX9t2j0ZTN9S/200w.gif" width="220" alt="a real cat, using a real laptop, like a professional" />
-
-<br/>
+<br/><br/>
 
 **Indie developer · AI security · shipped to real users**
 
@@ -16,11 +12,22 @@
 
 <br/>
 
+<img src="https://img.shields.io/static/v1?label=HF%20MODELS&message=3%2C714%20downloads%20(Dec%202026)&color=A78BFA&labelColor=18181B&style=flat-square" alt="3,714 Hugging Face model downloads in the month to 28 Dec 2026" />
+<img src="https://img.shields.io/static/v1?label=EXTENSIONS&message=320%2B%20downloads&color=A78BFA&labelColor=18181B&style=flat-square" alt="320+ extension downloads" />
+<img src="https://img.shields.io/static/v1?label=AXOMQUEST&message=Live%20on%20Google%20Play&color=A78BFA&labelColor=18181B&style=flat-square" alt="AxomQuest live on Google Play" />
+<img src="https://img.shields.io/static/v1?label=TESTS&message=1%2C400%2B%20automated&color=A78BFA&labelColor=18181B&style=flat-square" alt="1,400+ automated tests" />
+<img src="https://img.shields.io/static/v1?label=PAPERS&message=2%20on%20Zenodo&color=A78BFA&labelColor=18181B&style=flat-square" alt="2 papers on Zenodo" />
+
+<br/><br/>
+
 <a href="https://github.com/MadB0i?tab=repositories">
 <img src="https://img.shields.io/badge/VIEW_ALL_PROJECTS-18181B?style=for-the-badge&logo=github&logoColor=white" alt="view all projects" />
 </a>
-<a href="https://github.com/MadB0i/MadB0i">
-<img src="https://img.shields.io/github/stars/MadB0i/MadB0i?style=for-the-badge&color=A78BFA&labelColor=18181B" alt="stars" />
+<a href="https://madb0i.github.io/Portfolio">
+<img src="https://img.shields.io/badge/PORTFOLIO-18181B?style=for-the-badge&logo=githubpages&logoColor=A78BFA" alt="portfolio" />
+</a>
+<a href="https://huggingface.co/MadB0i">
+<img src="https://img.shields.io/badge/HUGGING_FACE-18181B?style=for-the-badge&logo=huggingface&logoColor=FFD21E" alt="hugging face" />
 </a>
 
 </div>
@@ -49,35 +56,53 @@ Most of my projects start the same way: **"Wait... why doesn't this already exis
 <tr>
 <td width="50%" valign="top">
 
-### [KAVACH](https://github.com/MadB0i/KAVACH)
+### [Offline Security Models](https://huggingface.co/MadB0i)
 
-**Zero-trust execution layer for AI agents** — every tool call is authorized against an explicit default-deny policy and recorded in a tamper-evident audit chain.
+**Fine-tuned local models on Hugging Face** — **Mahoraga 4B** (two-stage QLoRA distillation on ~3,200 curated traces; **+20.3 points** above its base model on 40 appsec cases) and **Coding Agent Security 3B**, built to run offline via Ollama or llama.cpp. **3,714 downloads** in the month to 28 Dec 2026.
 
-<img src="https://img.shields.io/badge/Rust-000000?style=flat-square&logo=rust&logoColor=white" alt="Rust" />
-<img src="https://img.shields.io/badge/zero--trust-A78BFA?style=flat-square" alt="zero-trust" />
+<img src="https://img.shields.io/badge/Hugging_Face-18181B?style=flat-square&logo=huggingface&logoColor=FFD21E" alt="Hugging Face" />
+<img src="https://img.shields.io/badge/QLoRA-A78BFA?style=flat-square" alt="QLoRA" />
+<img src="https://img.shields.io/badge/GGUF-18181B?style=flat-square" alt="GGUF" />
+<img src="https://img.shields.io/badge/Ollama-18181B?style=flat-square&logo=ollama&logoColor=white" alt="Ollama" />
+
+<br/>
+<sub><a href="https://huggingface.co/MadB0i/Mahoraga-4B-Sec-Distill-GGUF">Mahoraga 4B</a> · <a href="https://huggingface.co/MadB0i/coding-agent-security-3b-GGUF">Coding Agent Security 3B</a> · <a href="https://huggingface.co/MadB0i/coding-agent-security-dataset">dataset</a></sub>
 
 </td>
 <td width="50%" valign="top">
 
-### [RepoProof](https://github.com/MadB0i/RepoProof)
+### [ShipSafe](https://github.com/MadB0i/shipsafe)
 
-**Published CLI that audits AI-generated repos** for quality and security risk — deterministic checks, SARIF output, fully local-first.
-
-`npx repoproof`
+**Local-first security scanner for VS Code & Cursor** — 24 rules flagging exposed secrets and unsafe database permissions, local Git commit checks, and secret redaction for AI prompts with zero telemetry. **320+ extension downloads.**
 
 <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" />
+<img src="https://img.shields.io/badge/zero_telemetry-A78BFA?style=flat-square" alt="zero telemetry" />
 
 <br/>
-<sub><a href="https://www.npmjs.com/package/repoproof">npm</a> · <a href="https://github.com/MadB0i/RepoProof">source</a></sub>
+<sub><a href="https://marketplace.visualstudio.com/items?itemName=shipsafe.shipsafe-security">VS Code Marketplace</a> · <a href="https://open-vsx.org/extension/shipsafe/shipsafe-security">Open VSX</a> · <a href="https://github.com/MadB0i/shipsafe">source</a></sub>
 
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 
+### [KAVACH & KavachBench](https://github.com/MadB0i/KAVACH)
+
+**Zero-trust execution layer & published evaluation paper** — human approvals and tamper-evident audit logs for Claude Code, Codex CLI and OpenCode. Blocked **88%** of 42 attack actions by default, and **all 42** after tuning on the same cases.
+
+<img src="https://img.shields.io/badge/Rust-000000?style=flat-square&logo=rust&logoColor=white" alt="Rust" />
+<img src="https://img.shields.io/badge/zero--trust-A78BFA?style=flat-square" alt="zero-trust" />
+<img src="https://img.shields.io/badge/Zenodo-024B80?style=flat-square&logo=zenodo&logoColor=white" alt="Zenodo" />
+
+<br/>
+<sub><a href="https://doi.org/10.5281/zenodo.23051753">paper (DOI)</a> · <a href="https://github.com/MadB0i/KAVACH">KAVACH</a> · <a href="https://github.com/MadB0i/KavachBench">KavachBench</a></sub>
+
+</td>
+<td width="50%" valign="top">
+
 ### [AxomQuest](https://play.google.com/store/apps/details?id=com.rupjyoti.missionkhaki)
 
-**Exam-prep app on Google Play** for Assam Police, ADRE & SSC aspirants — 100+ full mock tests with authentic negative marking, analytics, and in-test English / Hindi / Assamese translation.
+**Exam-prep app on Google Play** for ADRE, Assam Police & SSC aspirants — **200+ timed tests**, **5,000+ questions** and **50+ previous-year papers**, with offline sync in Assamese, Hindi & English and authentic negative marking.
 
 <img src="https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white" alt="Flutter" />
 <img src="https://img.shields.io/badge/Google_Play-414141?style=flat-square&logo=google-play&logoColor=white" alt="Google Play" />
@@ -86,36 +111,30 @@ Most of my projects start the same way: **"Wait... why doesn't this already exis
 <sub><a href="https://madb0i.github.io/AxomQuest/">live site</a> · <a href="https://github.com/MadB0i/AxomQuest">site repo</a></sub>
 
 </td>
-<td width="50%" valign="top">
-
-### [C.U.R.E](https://github.com/MadB0i/C.U.R.E)
-
-**Clean USB Rescue Engine & Security Console** — catches stealth malware, persistence mechanisms (Run keys, services, WMI), and LOLBins that Defender skips; 100% offline with evidence chains and zero telemetry.
-
-<img src="https://img.shields.io/badge/Rust-000000?style=flat-square&logo=rust&logoColor=white" alt="Rust" />
-<img src="https://img.shields.io/badge/Tauri-24C8DB?style=flat-square&logo=tauri&logoColor=white" alt="Tauri" />
-
-</td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 
-### [KavachBench](https://github.com/MadB0i/KavachBench)
+### [AstroTrust & AstroGuard](https://github.com/MadB0i/AstroTrust)
 
-**Research harness behind my first paper (in prep)** — measures Kavach against 42 real prompt-injection attacks from IssueTrojanBench, static analysis plus live baseline-vs-defended agent runs.
+**Published AI privacy & dark-pattern audit** — reviewed 93 sessions across language models and five Indian astrology apps for privacy risks and payment pressure; released a fine-tuned Qwen LoRA model and evaluation dataset.
 
 <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
-<img src="https://img.shields.io/badge/research-A78BFA?style=flat-square" alt="research" />
+<img src="https://img.shields.io/badge/LoRA-A78BFA?style=flat-square" alt="LoRA" />
+<img src="https://img.shields.io/badge/Zenodo-024B80?style=flat-square&logo=zenodo&logoColor=white" alt="Zenodo" />
+
+<br/>
+<sub><a href="https://doi.org/10.5281/zenodo.24623712">paper (DOI)</a> · <a href="https://huggingface.co/MadB0i/astrotrust-qwen2.5-0.5b-lora">Qwen LoRA model</a> · <a href="https://github.com/MadB0i/AstroTrust">source</a></sub>
 
 </td>
 <td width="50%" valign="top">
 
-### [ProbeLab](https://github.com/MadB0i/ProbeLab)
+### [C.U.R.E](https://github.com/MadB0i/C.U.R.E)
 
-**Local-first environment for evaluating AI agents** — grid-world planning plus protocol adherence inside a deny-by-default capability sandbox. It ships the audit that says how far that currently goes.
+**Clean USB Rescue Engine & offline Windows console** — catches stealth malware, suspicious startup entries (Run keys, services, WMI), and LOLBins; recovers disk space, restores quarantined files, and exports SARIF results with zero telemetry.
 
 <img src="https://img.shields.io/badge/Rust-000000?style=flat-square&logo=rust&logoColor=white" alt="Rust" />
-<img src="https://img.shields.io/badge/agent_evals-A78BFA?style=flat-square" alt="agent evals" />
+<img src="https://img.shields.io/badge/Tauri-24C8DB?style=flat-square&logo=tauri&logoColor=white" alt="Tauri" />
 
 </td>
 </tr>
@@ -123,7 +142,7 @@ Most of my projects start the same way: **"Wait... why doesn't this already exis
 
 <div align="center">
 
-<sub>Also: <a href="https://github.com/MadB0i/kabootar">Kabootar</a> — zero-backend encrypted interactive cards (<a href="https://madb0i.github.io/kabootar/">live demo</a>) · <a href="https://github.com/MadB0i/WireSong">WireSong</a> — generative network soundscape (<a href="https://madb0i.github.io/WireSong/">live demo</a>) · <a href="https://github.com/MadB0i/Pehredar">Pehredar</a> — ADB spyware detection · <a href="https://github.com/MadB0i/Ustad">Ustad</a> — local LLM studio · <a href="https://github.com/MadB0i?tab=repositories"><b>→ all repos</b></a></sub>
+<sub>Also: <a href="https://github.com/MadB0i/RepoProof">RepoProof</a> — audit AI-generated repos (<code>npx repoproof</code> · <a href="https://www.npmjs.com/package/repoproof">npm</a>) · <a href="https://github.com/MadB0i/ProbeLab">ProbeLab</a> — local-first AI agent eval sandbox · <a href="https://github.com/MadB0i/kabootar">Kabootar</a> — encrypted interactive cards (<a href="https://madb0i.github.io/kabootar/">live demo</a>) · <a href="https://github.com/MadB0i/WireSong">WireSong</a> — generative network soundscape (<a href="https://madb0i.github.io/WireSong/">live demo</a>) · <a href="https://github.com/MadB0i/Pehredar">Pehredar</a> — ADB spyware detection · <a href="https://github.com/MadB0i/Ustad">Ustad</a> — local LLM studio · <a href="https://github.com/MadB0i?tab=repositories"><b>→ all repos</b></a></sub>
 
 </div>
 
@@ -135,11 +154,24 @@ Most of my projects start the same way: **"Wait... why doesn't this already exis
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=rust,python,ts,js,dart,java&theme=dark" alt="languages" />
+<img src="https://skillicons.dev/icons?i=rust,python,ts,js,dart&theme=dark" alt="languages" />
 <br/>
 <img src="https://skillicons.dev/icons?i=flutter,react,nodejs,fastapi,tauri,firebase,sqlite,docker,git,github,vscode&theme=dark" alt="frameworks and tools" />
 <br/>
 <img src="https://skillicons.dev/icons?i=linux,bash,powershell,pytorch&theme=dark" alt="systems and ai" />
+
+<br/><br/>
+
+<img src="https://img.shields.io/badge/Hugging_Face-18181B?style=flat-square&logo=huggingface&logoColor=FFD21E" alt="Hugging Face" />
+<img src="https://img.shields.io/static/v1?label=&message=QLoRA%20fine-tuning&color=18181B&style=flat-square" alt="QLoRA fine-tuning" />
+<img src="https://img.shields.io/static/v1?label=&message=LLM%20Evaluation&color=18181B&style=flat-square" alt="LLM Evaluation" />
+<img src="https://img.shields.io/static/v1?label=&message=GGUF&color=18181B&style=flat-square" alt="GGUF" />
+<img src="https://img.shields.io/badge/Ollama-18181B?style=flat-square&logo=ollama&logoColor=white" alt="Ollama" />
+<img src="https://img.shields.io/static/v1?label=&message=llama.cpp&color=18181B&style=flat-square" alt="llama.cpp" />
+<img src="https://img.shields.io/static/v1?label=&message=Tokio&color=18181B&style=flat-square" alt="Tokio" />
+<img src="https://img.shields.io/static/v1?label=&message=SQL&color=18181B&style=flat-square" alt="SQL" />
+<img src="https://img.shields.io/badge/pytest-18181B?style=flat-square&logo=pytest&logoColor=0A9EDC" alt="pytest" />
+<img src="https://img.shields.io/badge/GitHub_Actions-18181B?style=flat-square&logo=githubactions&logoColor=2088FF" alt="GitHub Actions" />
 
 </div>
 
@@ -219,6 +251,12 @@ Most of my projects start the same way: **"Wait... why doesn't this already exis
 </a>
 <a href="mailto:contact.rupjyoti26@gmail.com">
 <img src="https://img.shields.io/badge/EMAIL-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="email" />
+</a>
+<a href="https://madb0i.github.io/Portfolio">
+<img src="https://img.shields.io/badge/PORTFOLIO-18181B?style=for-the-badge&logo=githubpages&logoColor=A78BFA" alt="portfolio" />
+</a>
+<a href="https://huggingface.co/MadB0i">
+<img src="https://img.shields.io/badge/HUGGING_FACE-18181B?style=for-the-badge&logo=huggingface&logoColor=FFD21E" alt="hugging face" />
 </a>
 
 <br/><br/>
