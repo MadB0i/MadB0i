@@ -12,8 +12,8 @@
 
 <br/>
 
-<img src="https://img.shields.io/static/v1?label=HF%20MODELS&message=3%2C714%20downloads%20(Dec%202026)&color=A78BFA&labelColor=18181B&style=flat-square" alt="3,714 Hugging Face model downloads in the month to 28 Dec 2026" />
-<img src="https://img.shields.io/static/v1?label=EXTENSIONS&message=320%2B%20downloads&color=A78BFA&labelColor=18181B&style=flat-square" alt="320+ extension downloads" />
+<img src="https://img.shields.io/static/v1?label=HF%20MODELS&message=3%2C714%20downloads%20(Dec%202026)&color=A78BFA&labelColor=18181B&style=flat-square" alt="4,000+ Hugging Face model downloads in the month to 28 Dec 2026" />
+<img src="https://img.shields.io/static/v1?label=EXTENSIONS&message=320%2B%20downloads&color=A78BFA&labelColor=18181B&style=flat-square" alt="500+ extension downloads" />
 <img src="https://img.shields.io/static/v1?label=AXOMQUEST&message=Live%20on%20Google%20Play&color=A78BFA&labelColor=18181B&style=flat-square" alt="AxomQuest live on Google Play" />
 <img src="https://img.shields.io/static/v1?label=TESTS&message=1%2C400%2B%20automated&color=A78BFA&labelColor=18181B&style=flat-square" alt="1,400+ automated tests" />
 <img src="https://img.shields.io/static/v1?label=PAPERS&message=2%20on%20Zenodo&color=A78BFA&labelColor=18181B&style=flat-square" alt="2 papers on Zenodo" />
@@ -58,7 +58,7 @@ Most of my projects start the same way: **"Wait... why doesn't this already exis
 
 ### [Offline Security Models](https://huggingface.co/MadB0i)
 
-**Fine-tuned local models on Hugging Face** — **Mahoraga 4B** (two-stage QLoRA distillation on ~3,200 curated traces; **+20.3 points** above its base model on 40 appsec cases) and **Coding Agent Security 3B**, built to run offline via Ollama or llama.cpp. **3,714 downloads** in the month to 28 Dec 2026.
+**Fine-tuned local models on Hugging Face** — **Mahoraga 4B** (two-stage QLoRA distillation on ~4,000+ curated traces; **+20.3 points** above its base model on 40 appsec cases) and **Coding Agent Security 3B**, built to run offline via Ollama or llama.cpp. **3,714 downloads** in the month to 28 Dec 2026.
 
 <img src="https://img.shields.io/badge/Hugging_Face-18181B?style=flat-square&logo=huggingface&logoColor=FFD21E" alt="Hugging Face" />
 <img src="https://img.shields.io/badge/QLoRA-A78BFA?style=flat-square" alt="QLoRA" />
@@ -73,7 +73,7 @@ Most of my projects start the same way: **"Wait... why doesn't this already exis
 
 ### [ShipSafe](https://github.com/MadB0i/shipsafe)
 
-**Local-first security scanner for VS Code & Cursor** — 24 rules flagging exposed secrets and unsafe database permissions, local Git commit checks, and secret redaction for AI prompts with zero telemetry. **320+ extension downloads.**
+**Local-first security scanner for VS Code & Cursor** — 24 rules flagging exposed secrets and unsafe database permissions, local Git commit checks, and secret redaction for AI prompts with zero telemetry. **500+ extension downloads.**
 
 <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" />
 <img src="https://img.shields.io/badge/zero_telemetry-A78BFA?style=flat-square" alt="zero telemetry" />
